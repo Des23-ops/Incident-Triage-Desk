@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A fictional IT support simulator for investigating and handing off ambiguous incidents.">
+  <meta name="theme-color" content="#14273a">
+  <title>Incident Triage Desk</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./assets/cases.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#investigation">Skip to investigation</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">＋</span> Incident Triage Desk</div>
+      <button class="reset" id="reset" type="button">Reset demo</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="kicker"><span class="dot"></span> Fictional practice lab</p>
+      <h1 id="page-title">Investigate before you escalate.</h1>
+      <p>Work through realistic support tickets at Alder Reach Services, a fictional organisation with a head office and two branches. Review the evidence, make a decision, and hand off your findings.</p>
+    </section>
+    <div class="desk">
+      <nav class="case-queue" aria-labelledby="queue-title">
+        <div class="queue-heading">
+          <h2 id="queue-title">Case queue</h2>
+          <span id="case-count"></span>
+        </div>
+        <div id="case-list"></div>
+      </nav>
+      <section id="investigation" aria-label="Investigation" tabindex="-1"></section>
+    </div>
+  </main>
+  <footer class="wrap footer">Incident Triage Desk · Independent portfolio project · All organisations, people and records are fictional.</footer>
+  <div class="sr-only" id="announcement" role="status" aria-live="polite" aria-atomic="true"></div>
+  <dialog id="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-description">
+    <form method="dialog">
+      <h2 id="reset-title">Reset the demo?</h2>
+      <p id="reset-description">This clears the evidence you’ve opened, your decisions, and handoff notes for all three cases.</p>
+      <div class="dialog-actions">
+        <button class="secondary" value="cancel" autofocus>Cancel</button>
+        <button class="primary" value="reset">Reset all cases</button>
+      </div>
+    </form>
+  </dialog>
+  <noscript><p class="wrap">Enable JavaScript to investigate the cases.</p></noscript>
+</body>
+</html>
